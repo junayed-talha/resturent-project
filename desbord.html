@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tttttttt</title>
+  <link rel="stylesheet" href="/src/assets/css/all.min.css">
+  <link rel="stylesheet" href="/src/assets/css/style.css">
+  <!-- <link href="/src/style.css" rel="stylesheet"> -->
+
+
+
+</head>
+
+<body>
+
+  <header class="border-b border-gray-200 bg-[#F7F7F7]">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+
+      <!-- Logo -->
+      <a href="#" class="flex items-center">
+        <img src="/src/assets/images/logo.jpeg" alt="Restaurant Logo" />
+      </a>
+
+      <!-- Navigation -->
+      <nav class="flex items-center gap-3 sm:gap-5">
+
+        <!-- Home -->
+        <a href="index.html"
+          class="rounded-lg px-4 py-2 text-xl font-medium text-gray-700 transition hover:bg-[#F0A500] hover:text-white">
+          Home
+        </a>
+
+        <!-- Dashboard -->
+        <a href="#"
+          class="rounded-lg px-4 py-2 text-xl font-medium text-gray-700 transition hover:bg-[#F0A500] hover:text-white">
+          Dashboard
+        </a>
+
+        <!-- Cart -->
+        <button type="button"
+          class="relative flex h-11 w-11 items-center justify-center rounded-lg bg-[#F0A500] text-white transition hover:bg-[#d99000]"
+          aria-label="Shopping Cart">
+          <!-- Cart Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+            stroke="currentColor" class="h-6 w-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.43m0 0L6.75 15.75a2.25 2.25 0 0 0 2.182 1.7h7.136a2.25 2.25 0 0 0 2.182-1.7l1.644-6.485a.75.75 0 0 0-.727-.935H5.106Zm4.5 0h12.01M9 20.25h.008v.008H9v-.008Zm7.5 0h.008v.008h-.008v-.008Z" />
+          </svg>
+
+          <!-- Cart Count -->
+          <span
+            class="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-500 px-1 text-xs font-bold text-white">
+            0
+          </span>
+        </button>
+
+      </nav>
+    </div>
+  </header>
+
+
+
+  <!-- Add Product Section -->
+  <section class="min-h-screen bg-gray-50 pt-30">
+    <div class="mx-auto max-w-2xl px-4 sm:px-6 lg:px-8">
+
+      <!-- Form Card -->
+      <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+
+        <!-- Heading -->
+        <div class="mb-8">
+          <p class="text-sm font-semibold uppercase tracking-[3px] text-[#F0A500]">
+            Restaurant
+          </p>
+
+          <h2 class="mt-2 text-2xl font-bold text-gray-900 sm:text-3xl">
+            Add New Product
+          </h2>
+
+          <p class="mt-2 text-sm text-gray-500">
+            Add a new food item to your restaurant menu.
+          </p>
+        </div>
+
+
+        <!-- Form -->
+        <form>
+
+          <!-- Product Name -->
+          <div class="mb-5">
+            <label for="product_name" class="mb-2 block text-sm font-semibold text-gray-700">
+              Product Name
+            </label>
+
+            <input type="text" id="product_name" name="product_name" placeholder="Enter product name"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-[#F0A500] focus:ring-2 focus:ring-[#F0A500]/20" />
+          </div>
+
+
+          <!-- Image Select -->
+          <div class="mb-5">
+            <label for="image" class="mb-2 block text-sm font-semibold text-gray-700">
+              Product Image
+            </label>
+
+            <select id="image" name="image"
+              class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-700 outline-none transition focus:border-[#F0A500] focus:ring-2 focus:ring-[#F0A500]/20">
+              <option value="">Select an image</option>
+
+              <option value="/src/assets/images/rood1.jpeg">
+                rood1.jpeg
+              </option>
+
+              <option value="/src/assets/images/rood2.jpeg">
+                rood2.jpeg
+              </option>
+
+              <option value="/src/assets/images/rood3.jpeg">
+                rood3.jpeg
+              </option>
+
+              <option value="/src/assets/images/rood4.jpeg">
+                rood4.jpeg
+              </option>
+
+              <option value="/src/assets/images/rood5.webp">
+                rood5.webp
+              </option>
+
+              <option value="/src/assets/images/rood6.jpg">
+                rood6.jpg
+              </option>
+
+              <option value="/src/assets/images/rood7.jpg">
+                rood7.jpg
+              </option>
+
+              <option value="/src/assets/images/rood8.webp">
+                rood8.webp
+              </option>
+
+              <option value="/src/assets/images/rood9.webp">
+                rood9.webp
+              </option>
+
+              <option value="/src/assets/images/rood10.jpg">
+                rood10.jpg
+              </option>
+
+              <option value="/src/assets/images/rood12.jpg">
+                rood12.jpg
+              </option>
+
+              <option value="/src/assets/images/rood13.jpg">
+                rood13.jpg
+              </option>
+
+              <option value="/src/assets/images/rood14.jpg">
+                rood14.jpg
+              </option>
+
+              <option value="/src/assets/images/rood15.jpg">
+                rood15.jpg
+              </option>
+
+              <option value="/src/assets/images/rood16.jpg">
+                rood16.jpg
+              </option>
+
+              <option value="/src/assets/images/rood17.png">
+                rood17.png
+              </option>
+
+            </select>
+          </div>
+
+
+          <!-- Price -->
+          <div class="mb-5">
+            <label for="price" class="mb-2 block text-sm font-semibold text-gray-700">
+              Price
+            </label>
+
+            <div class="relative">
+
+              <span class="absolute left-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-[#F0A500]">
+                $
+              </span>
+
+              <input type="number" id="price" name="price" placeholder="Enter price" min="0" step="0.01"
+                class="w-full rounded-lg border border-gray-300 py-3 pl-9 pr-4 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-[#F0A500] focus:ring-2 focus:ring-[#F0A500]/20" />
+
+            </div>
+          </div>
+
+
+          <!-- Rating -->
+          <div class="mb-7">
+            <label for="ratting" class="mb-2 block text-sm font-semibold text-gray-700">
+              Rating
+            </label>
+
+            <select id="ratting" name="ratting"
+              class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-700 outline-none transition focus:border-[#F0A500] focus:ring-2 focus:ring-[#F0A500]/20">
+              <option value="">Select rating</option>
+              <option value="1">★ 1.0</option>
+              <option value="2">★★ 2.0</option>
+              <option value="3">★★★ 3.0</option>
+              <option value="4">★★★★ 4.0</option>
+              <option value="5">★★★★★ 5.0</option>
+            </select>
+          </div>
+
+
+          <!-- Submit Button -->
+          <button type="submit"
+            class="w-full rounded-lg bg-[#F0A500] px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition duration-300 hover:bg-[#d99000] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-[#F0A500]/40">
+            Add Product
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="bg-gray-950 text-gray-300">
+
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Logo & About -->
+        <div>
+          <!-- Logo -->
+          <a href="#" class="inline-flex items-center">
+
+            <!-- Restaurant Logo -->
+            <a href="#" class="group inline-flex items-center gap-3">
+
+              <!-- Logo Icon -->
+              <div
+                class="flex h-11 w-11 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 shadow-sm transition duration-300 group-hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+                  stroke="currentColor" class="h-6 w-6">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M12 3v18M8 5v6a4 4 0 0 0 8 0V5M6 5v4M18 5v4M5 21h14" />
+                </svg>
+              </div>
+
+              <!-- Logo Name -->
+              <div>
+                <h1 class="text-[25px] font-extrabold tracking-tight text-gray-900">
+                  <span class="text-[#F0A500]">Restaurant</span>
+                </h1>
+
+                <p class="mt-1 text-[10px] font-medium uppercase tracking-[2px] text-gray-400">
+                  Taste • Quality • Love
+                </p>
+              </div>
+
+            </a>
+          </a>
+
+          <h2 class="mt-4 text-xl font-bold text-white">
+            Our Restaurant
+          </h2>
+
+          <p class="mt-3 max-w-sm text-sm leading-6 text-gray-400">
+            We serve fresh, delicious and high-quality food
+            made with love. Enjoy your favorite meals with us.
+          </p>
+
+          <!-- Social Icons -->
+          <div class="mt-6 flex gap-3">
+
+            <a href="#" aria-label="Facebook"
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 transition hover:bg-white">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M13.5 21v-8h2.5l.4-3h-2.9V8.1c0-.9.3-1.5 1.6-1.5h1.7V4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V10H8v3h2.4v8h3.1Z" />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="Instagram"
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 transition hover:bg-white">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2">
+                <rect width="18" height="18" x="3" y="3" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17.5 6.5h.01" />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="Twitter"
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 transition hover:bg-white">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-5-6.6L6.1 22H3l7.3-8.4L2.8 2h6.5l4.5 6 5.1-6Zm-1.1 17.8h1.7L8.3 4.1H6.5l11.3 15.7Z" />
+              </svg>
+            </a>
+
+          </div>
+        </div>
+
+
+        <!-- Navigation -->
+        <div>
+          <h3 class="text-lg font-semibold text-white">
+            Navigation
+          </h3>
+
+          <div class="mt-2 h-1 w-10 rounded-full bg-[#F0A500]"></div>
+
+          <ul class="mt-6 space-y-3 text-sm">
+
+            <li>
+              <a href="#" class="transition hover:text-[#F0A500]">
+                Home
+              </a>
+            </li>
+
+            <li>
+              <a href="#products" class="transition hover:text-[#F0A500]">
+                Menu
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="transition hover:text-[#F0A500]">
+                Dashboard
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="transition hover:text-[#F0A500]">
+                About Us
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="transition hover:text-[#F0A500]">
+                Contact
+              </a>
+            </li>
+
+          </ul>
+        </div>
+
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-lg font-semibold text-white">
+            Quick Links
+          </h3>
+
+          <div class="mt-2 h-1 w-10 rounded-full bg-[#F0A500]"></div>
+
+          <ul class="mt-6 space-y-3 text-sm">
+
+            <li>
+              <a href="#" class="flex items-center gap-2 transition hover:text-[#F0A500]">
+                <span class="text-[#F0A500]">›</span>
+                Order Tracking
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="flex items-center gap-2 transition hover:text-[#F0A500]">
+                <span class="text-[#F0A500]">›</span>
+                FAQs
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="flex items-center gap-2 transition hover:text-[#F0A500]">
+                <span class="text-[#F0A500]">›</span>
+                Terms & Conditions
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="flex items-center gap-2 transition hover:text-[#F0A500]">
+                <span class="text-[#F0A500]">›</span>
+                Privacy Policy
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="flex items-center gap-2 transition hover:text-[#F0A500]">
+                <span class="text-[#F0A500]">›</span>
+                Support
+              </a>
+            </li>
+
+          </ul>
+        </div>
+
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-lg font-semibold text-white">
+            Contact Us
+          </h3>
+
+          <div class="mt-2 h-1 w-10 rounded-full bg-[#F0A500]"></div>
+
+          <div class="mt-6 space-y-4 text-sm">
+
+            <!-- Phone -->
+            <div class="flex items-start gap-3">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950">
+                ☎
+              </div>
+
+              <div>
+                <p class="text-gray-400">Phone</p>
+                <p class="mt-1 text-white">
+                  +880 1234 567890
+                </p>
+              </div>
+            </div>
+
+
+            <!-- Email -->
+            <div class="flex items-start gap-3">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950">
+                @
+              </div>
+
+              <div>
+                <p class="text-gray-400">Email</p>
+                <p class="mt-1 text-white">
+                  info@restaurant.com
+                </p>
+              </div>
+            </div>
+
+
+            <!-- Location -->
+            <div class="flex items-start gap-3">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950">
+                📍
+              </div>
+
+              <div>
+                <p class="text-gray-400">Address</p>
+                <p class="mt-1 text-white">
+                  Dhaka, Bangladesh
+                </p>
+              </div>
+            </div>
+
+
+            <!-- Opening Hours -->
+            <div class="flex items-start gap-3">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950">
+                ◷
+              </div>
+
+              <div>
+                <p class="text-gray-400">Opening Hours</p>
+                <p class="mt-1 text-white">
+                  9:00 AM - 11:00 PM
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- Copyright -->
+    <div class="border-t border-gray-800">
+
+      <div
+        class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-center text-sm text-gray-500 sm:flex-row sm:px-6 lg:px-8">
+
+        <p>
+          © 2026
+          <span class="font-semibold text-[#F0A500]">
+            Our Restaurant
+          </span>
+          . All rights reserved.
+        </p>
+
+        <p>
+          Made with
+          <span class="text-[#F0A500]">♥</span>
+          for food lovers
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
