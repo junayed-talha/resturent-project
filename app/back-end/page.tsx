@@ -1,6 +1,7 @@
-export const instant = false;
+
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+export const instant = false;
 
 import Theme from "@/components/back-end/Theme";
 import Navbar from "@/components/back-end/Navbar";
