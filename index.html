@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tttttttt</title>
+<link rel="stylesheet" href="/src/assets/css/all.min.css">
+<link rel="stylesheet" href="/src/assets/css/style.css">
+  <!-- <link href="/src/style.css" rel="stylesheet"> -->
+
+
+
+  </head>
+  <body>
+
+<!-- Header -->
+<header class="border-b border-gray-200 bg-[#F7F7F7]">
+  <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+
+    <!-- Logo -->
+    <a href="#" class="flex items-center">
+      <img
+        src="/src/assets/images/logo.jpeg"
+        alt="Restaurant Logo"
+      
+      />
+    </a>
+
+    <!-- Navigation -->
+    <nav class="flex items-center gap-3 sm:gap-5">
+
+      <!-- Home -->
+      <a
+        href="#"
+        class="rounded-lg px-4 py-2 text-xl font-medium text-gray-700 transition hover:bg-[#F0A500] hover:text-white"
+      >
+        Home
+      </a>
+
+      <!-- Dashboard -->
+      <a
+        href="desbord.html"
+        class="rounded-lg px-4 py-2 text-xl font-medium text-gray-700 transition hover:bg-[#F0A500] hover:text-white"
+      >
+        Dashboard
+      </a>
+
+      <!-- Cart -->
+      <button
+        type="button"
+        class="relative flex h-11 w-11 items-center justify-center rounded-lg bg-[#F0A500] text-white transition hover:bg-[#d99000]"
+        aria-label="Shopping Cart"
+      >
+        <!-- Cart Icon -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.8"
+          stroke="currentColor"
+          class="h-6 w-6"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.43m0 0L6.75 15.75a2.25 2.25 0 0 0 2.182 1.7h7.136a2.25 2.25 0 0 0 2.182-1.7l1.644-6.485a.75.75 0 0 0-.727-.935H5.106Zm4.5 0h12.01M9 20.25h.008v.008H9v-.008Zm7.5 0h.008v.008h-.008v-.008Z"
+          />
+        </svg>
+
+        <!-- Cart Count -->
+        <span
+          class="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-500 px-1 text-xs font-bold text-white"
+        >
+          0
+        </span>
+      </button>
+
+    </nav>
+  </div>
+</header>
+
+
+
+<!-- Hero Section -->
+<section
+  class="relative flex min-h-[800px] items-center bg-cover bg-center"
+  style="background-image: url('/src/assets/images/benar.jpeg');"
+>
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/55"></div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 text-center sm:px-6 lg:px-8">
+
+    <p class="mb-3 text-sm font-semibold uppercase tracking-[4px] text-[#F0A500]">
+      Welcome to Our Restaurant
+    </p>
+
+    <h1 class="mx-auto max-w-3xl text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+      Delicious Food,
+      <span class="text-[#F0A500]">Made With Love</span>
+    </h1>
+
+    <p class="mx-auto mt-5 max-w-2xl text-base leading-7 text-gray-200 sm:text-lg">
+      Enjoy fresh, delicious and tasty food made with quality ingredients.
+      Order your favorite meal and enjoy it with us.
+    </p>
+
+    <!-- Button -->
+    <div class="mt-8">
+      <a
+        href="#products"
+        class="inline-flex items-center rounded-lg bg-[#F0A500] px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition duration-300 hover:bg-[#d99000] hover:shadow-xl"
+      >
+        Order Now
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="2"
+          stroke="currentColor"
+          class="ml-2 h-5 w-5"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
+          />
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- Product Section -->
+<section id="products" class="bg-gray-50 py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Heading -->
+    <div class="mb-10 text-center">
+      <p class="mb-2 text-sm font-semibold uppercase tracking-[3px] text-[#F0A500]">
+        Our Menu
+      </p>
+
+      <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">
+        Popular <span class="text-[#F0A500]">Foods</span>
+      </h2>
+
+      <p class="mx-auto mt-3 max-w-2xl text-sm leading-6 text-gray-500 sm:text-base">
+        Explore our delicious food menu and choose your favorite meal.
+      </p>
+    </div>
+
+
+    <!-- Product Grid -->
+    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+
+
+      <!-- Product 01 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood1.jpeg"
+            alt="Chicken Burger"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Chicken Burger
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $12.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="flex text-sm">
+              <span class="text-[#F0A500]">★★★★★</span>
+            </div>
+
+            <span class="text-xs text-gray-400">
+              5.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 02 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood2.jpeg"
+            alt="Chicken Cheese Pizza"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Chicken Cheese Pizza
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $15.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★★★
+            </div>
+
+            <span class="text-xs text-gray-400">
+              5.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 03 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood3.jpeg"
+            alt="Chicken Fry"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Chicken Fry
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $32.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★☆☆
+            </div>
+
+            <span class="text-xs text-gray-400">
+              3.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 04 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood4.jpeg"
+            alt="Chicken Sandwich"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Chicken Sandwich
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $7.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★★★
+            </div>
+
+            <span class="text-xs text-gray-400">
+              5.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 05 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood5.webp"
+            alt="Fry Burger"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Fry Burger
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $10.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★★★
+            </div>
+
+            <span class="text-xs text-gray-400">
+              5.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 06 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood6.jpg"
+            alt="Grill Chicken"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Grill Chicken
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $13.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★★★
+            </div>
+
+            <span class="text-xs text-gray-400">
+              5.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 07 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood7.jpg"
+            alt="Creamy Pasta"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Creamy Pasta
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $14.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★★☆
+            </div>
+
+            <span class="text-xs text-gray-400">
+              4.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 08 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood8.webp"
+            alt="Seekh Kebab"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Seekh Kebab
+            </h3>
+
+            <span class="whitespace-nowrap text-base font-bold text-gray-900">
+              $18.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">
+              ★★★★★
+            </div>
+
+            <span class="text-xs text-gray-400">
+              5.0
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Product 09 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood9.webp"
+            alt="Chicken Wings"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Chicken Wings
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $16.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★★</div>
+            <span class="text-xs text-gray-400">5.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 10 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood10.jpg"
+            alt="Beef Burger"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Beef Burger
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $17.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★☆</div>
+            <span class="text-xs text-gray-400">4.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 11 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood12.jpg"
+            alt="Special Pizza"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Special Pizza
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $20.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★★</div>
+            <span class="text-xs text-gray-400">5.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 12 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood13.jpg"
+            alt="Chicken Tikka"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Chicken Tikka
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $19.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★★</div>
+            <span class="text-xs text-gray-400">5.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 13 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood14.jpg"
+            alt="French Fries"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              French Fries
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $8.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★☆</div>
+            <span class="text-xs text-gray-400">4.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 14 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood15.jpg"
+            alt="Grilled Beef"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Grilled Beef
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $25.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★★</div>
+            <span class="text-xs text-gray-400">5.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 15 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood16.jpg"
+            alt="Special Chicken"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              Special Chicken
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $22.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★☆</div>
+            <span class="text-xs text-gray-400">4.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Product 16 -->
+      <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+
+        <div class="h-52 overflow-hidden">
+          <img
+            src="/src/assets/images/rood17.png"
+            alt="BBQ Special"
+            class="h-full w-full object-cover transition duration-300 hover:scale-105"
+          />
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-base font-semibold text-gray-900">
+              BBQ Special
+            </h3>
+
+            <span class="text-base font-bold text-gray-900">
+              $28.00
+            </span>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between">
+            <div class="text-sm text-[#F0A500]">★★★★★</div>
+            <span class="text-xs text-gray-400">5.0</span>
+          </div>
+
+          <button
+            class="mt-4 w-full rounded-lg bg-[#F0A500] py-3 text-sm font-semibold text-white transition hover:bg-[#d99000]"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-gray-950 text-gray-300">
+
+  <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+      <!-- Logo & About -->
+      <div>
+        <!-- Logo -->
+        <a href="#" class="inline-flex items-center">
+        
+           <!-- Restaurant Logo -->
+<a href="#" class="group inline-flex items-center gap-3">
+
+  <!-- Logo Icon -->
+  <div
+    class="flex h-11 w-11 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 shadow-sm transition duration-300 group-hover:scale-105"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke-width="1.8"
+      stroke="currentColor"
+      class="h-6 w-6"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="M12 3v18M8 5v6a4 4 0 0 0 8 0V5M6 5v4M18 5v4M5 21h14"
+      />
+    </svg>
+  </div>
+
+  <!-- Logo Name -->
+  <div>
+    <h1 class="text-[25px] font-extrabold tracking-tight text-gray-900">
+      <span class="text-[#F0A500]">Restaurant</span>
+    </h1>
+
+    <p class="mt-1 text-[10px] font-medium uppercase tracking-[2px] text-gray-400">
+      Taste • Quality • Love
+    </p>
+  </div>
+
+</a>
+        </a>
+
+        <h2 class="mt-4 text-xl font-bold text-white">
+          Our Restaurant
+        </h2>
+
+        <p class="mt-3 max-w-sm text-sm leading-6 text-gray-400">
+          We serve fresh, delicious and high-quality food
+          made with love. Enjoy your favorite meals with us.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="mt-6 flex gap-3">
+
+          <a
+            href="#"
+            aria-label="Facebook"
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 transition hover:bg-white"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M13.5 21v-8h2.5l.4-3h-2.9V8.1c0-.9.3-1.5 1.6-1.5h1.7V4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V10H8v3h2.4v8h3.1Z"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="#"
+            aria-label="Instagram"
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 transition hover:bg-white"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect width="18" height="18" x="3" y="3" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <path d="M17.5 6.5h.01" />
+            </svg>
+          </a>
+
+          <a
+            href="#"
+            aria-label="Twitter"
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-[#F0A500] text-gray-950 transition hover:bg-white"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-5-6.6L6.1 22H3l7.3-8.4L2.8 2h6.5l4.5 6 5.1-6Zm-1.1 17.8h1.7L8.3 4.1H6.5l11.3 15.7Z"
+              />
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+
+      <!-- Navigation -->
+      <div>
+        <h3 class="text-lg font-semibold text-white">
+          Navigation
+        </h3>
+
+        <div class="mt-2 h-1 w-10 rounded-full bg-[#F0A500]"></div>
+
+        <ul class="mt-6 space-y-3 text-sm">
+
+          <li>
+            <a
+              href="#"
+              class="transition hover:text-[#F0A500]"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#products"
+              class="transition hover:text-[#F0A500]"
+            >
+              Menu
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="transition hover:text-[#F0A500]"
+            >
+              Dashboard
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="transition hover:text-[#F0A500]"
+            >
+              About Us
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="transition hover:text-[#F0A500]"
+            >
+              Contact
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-semibold text-white">
+          Quick Links
+        </h3>
+
+        <div class="mt-2 h-1 w-10 rounded-full bg-[#F0A500]"></div>
+
+        <ul class="mt-6 space-y-3 text-sm">
+
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-2 transition hover:text-[#F0A500]"
+            >
+              <span class="text-[#F0A500]">›</span>
+              Order Tracking
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-2 transition hover:text-[#F0A500]"
+            >
+              <span class="text-[#F0A500]">›</span>
+              FAQs
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-2 transition hover:text-[#F0A500]"
+            >
+              <span class="text-[#F0A500]">›</span>
+              Terms & Conditions
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-2 transition hover:text-[#F0A500]"
+            >
+              <span class="text-[#F0A500]">›</span>
+              Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-2 transition hover:text-[#F0A500]"
+            >
+              <span class="text-[#F0A500]">›</span>
+              Support
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-lg font-semibold text-white">
+          Contact Us
+        </h3>
+
+        <div class="mt-2 h-1 w-10 rounded-full bg-[#F0A500]"></div>
+
+        <div class="mt-6 space-y-4 text-sm">
+
+          <!-- Phone -->
+          <div class="flex items-start gap-3">
+            <div
+              class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950"
+            >
+              ☎
+            </div>
+
+            <div>
+              <p class="text-gray-400">Phone</p>
+              <p class="mt-1 text-white">
+                +880 1234 567890
+              </p>
+            </div>
+          </div>
+
+
+          <!-- Email -->
+          <div class="flex items-start gap-3">
+            <div
+              class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950"
+            >
+              @
+            </div>
+
+            <div>
+              <p class="text-gray-400">Email</p>
+              <p class="mt-1 text-white">
+                info@restaurant.com
+              </p>
+            </div>
+          </div>
+
+
+          <!-- Location -->
+          <div class="flex items-start gap-3">
+            <div
+              class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950"
+            >
+              📍
+            </div>
+
+            <div>
+              <p class="text-gray-400">Address</p>
+              <p class="mt-1 text-white">
+                Dhaka, Bangladesh
+              </p>
+            </div>
+          </div>
+
+
+          <!-- Opening Hours -->
+          <div class="flex items-start gap-3">
+            <div
+              class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F0A500] text-gray-950"
+            >
+              ◷
+            </div>
+
+            <div>
+              <p class="text-gray-400">Opening Hours</p>
+              <p class="mt-1 text-white">
+                9:00 AM - 11:00 PM
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Copyright -->
+  <div class="border-t border-gray-800">
+
+    <div
+      class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-center text-sm text-gray-500 sm:flex-row sm:px-6 lg:px-8"
+    >
+
+      <p>
+        © 2026
+        <span class="font-semibold text-[#F0A500]">
+          Our Restaurant
+        </span>
+        . All rights reserved.
+      </p>
+
+      <p>
+        Made with
+        <span class="text-[#F0A500]">♥</span>
+        for food lovers
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

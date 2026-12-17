@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #C9184A;
+    --color-secondary: #AC113D;
+    --font-main: "DM Serif Display", serif;
+    --font-secondary: "Jost", sans-serif;
+}
+
+@layer {
+    .container {
+        @apply max-w-[1210px] mx-auto px-3 lg:px-5;
+    }
+}
