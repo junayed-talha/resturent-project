@@ -1,0 +1,258 @@
+export const ICON_NAMES = [
+  "code", "window", "monitor", "cart", "wrench", "database", "wordpress",
+  "github", "whatsapp", "linkedin", "facebook", "instagram", "threads",
+  "mail", "phone", "pin", "link",
+];
+
+export const defaultContent = {
+  theme: { accent: "#84cc16", soft: "#86efac" },
+
+  navbar: {
+    logo: "JT",
+    name: "Junayed Talha",
+    links: [
+      { label: "Home", href: "/" },
+      { label: "About", href: "/#about" },
+      { label: "Skills", href: "/#skills" },
+      { label: "Projects", href: "/#projects" },
+      { label: "Services", href: "/#services" },
+      { label: "Contact", href: "/#contact" },
+    ],
+    buttonText: "Hire me",
+    buttonLink: "/#contact",
+  },
+
+  hero: {
+    topRole: "FULL-STACK WEB DEVELOPER",
+    availability: "AVAILABLE FOR FREELANCE & CONTRACTS",
+    watermark: "PORTFOLIO",
+    greeting: "Hello, I'm",
+    firstName: "JUNAYED",
+    lastName: "TALHA",
+    role: "FULL-STACK WEB DEVELOPER",
+    bio: "Hi, I'm Junayed Talha. Building fast, responsive and production-ready web apps with React, TypeScript and Tailwind CSS, with clean code and pixel-perfect design.",
+    location: "DHAKA, BANGLADESH",
+    primaryButton: { label: "Explore Apps & Websites", link: "/#projects" },
+    secondaryButton: { label: "Contact Me", link: "/#contact" },
+    pills: [{ label: "Resume PDF", link: "/resume.pdf" }],
+    image: "/profile-1.jpg",
+    imageName: "Junayed Talha",
+    imageBadge: "DEVELOPER",
+    statementLabel: "Statement",
+    statement:
+      "Turning complex business requirements into powerful, high-converting digital applications.",
+    stats: [
+      { value: "5", label: "PROJECTS", sub: "" },
+      { value: "6", label: "SERVICES", sub: "" },
+    ],
+    scrollText: "Scroll to explore",
+  },
+
+  about: {
+    label: "Developer Biography",
+    title: "About Junayed Talha",
+    location: "Dhaka, Bangladesh",
+    image: "/profile-1.jpg",
+    imageName: "Junayed Talha",
+    imageLocation: "Dhaka, BD",
+    availableText: "Available",
+    labTitle: "Dev Lab: React, Next.js, TypeScript and Tailwind workflow",
+    labBadge: "Daily Practice",
+    tagline: "Modern Web Development",
+    heading: "Building Digital Experiences",
+    paragraphs: [
+      "I'm Junayed Talha, a Full-Stack Web Developer focused on building modern, responsive, and user-friendly web applications.",
+      "I work with modern web technologies, including React, Next.js, TypeScript, and Tailwind CSS. I also work with WordPress to create functional and visually engaging websites.",
+      "I enjoy turning ideas into practical digital solutions, with a focus on clean code, thoughtful design, and smooth user experiences.",
+    ],
+    cards: [
+      {
+        icon: "code",
+        title: "FRONTEND DEVELOPMENT",
+        text: "HTML, CSS, JavaScript, TypeScript, React, Next.js and Tailwind CSS for modern responsive interfaces.",
+      },
+      {
+        icon: "database",
+        title: "BACKEND & DATABASE",
+        text: "Next.js Route Handlers, Supabase, API integration and Cloudinary for full-stack features.",
+      },
+      {
+        icon: "wordpress",
+        title: "WORDPRESS DEVELOPMENT",
+        text: "Functional and visually engaging WordPress websites, built with Git, GitHub, pnpm and shadcn/ui workflow.",
+      },
+    ],
+    quote:
+      "Good software is built with clean code, thoughtful design and real care for the people who use it.",
+    authorName: "Junayed Talha",
+    authorRole: "Full-Stack Web Developer · Dhaka, BD",
+    badge: "WordPress Developer",
+    buttonText: "GitHub ↗",
+    buttonLink: "#",
+  },
+
+  skills: {
+    label: "Tech Stack",
+    title: "Skills & Tools",
+    items: [
+      "CSS3", "HTML5", "JAVASCRIPT", "POWERSHELL", "TYPESCRIPT",
+      "WINDOWS TERMINAL", "VERCEL", "BOOTSTRAP", "EXPRESS.JS", "REDUX",
+      "NEXT", "NPM", "PNPM", "REACT", "NODE.JS", "REACT HOOK FORM",
+      "REACT ROUTER", "VITE", "TAILWINDCSS", "MONGODB", "POSTGRES",
+      "SUPABASE", "MYSQL", "PRISMA", "ADOBE", "ADOBE AFTER EFFECTS",
+      "FIGMA", "GITHUB", "GIT", "BABEL", "POSTMAN",
+    ],
+  },
+
+  projects: {
+    label: "Projects",
+    title: "Things I've built",
+    subtitle: "A selection of my recent work.",
+    items: [
+      {
+        title: "E-commerce Website",
+        desc: "A modern online store for browsing products, managing the cart and placing orders.",
+        status: "In progress",
+        tags: ["Next.js", "TypeScript", "Tailwind"],
+        demo: "",
+        github: "#",
+        image: "",
+      },
+      {
+        title: "Organisation Website",
+        desc: "A clean, professional website presenting an organisation, its team, services and contact details.",
+        status: "Completed",
+        tags: ["React", "TypeScript", "Tailwind"],
+        demo: "",
+        github: "#",
+        image: "",
+      },
+      {
+        title: "Service Website",
+        desc: "A responsive website for showcasing services, pricing and getting new customer enquiries.",
+        status: "Completed",
+        tags: ["React", "Tailwind", "WordPress"],
+        demo: "",
+        github: "#",
+        image: "",
+      },
+      {
+        title: "Doctor Appointment",
+        desc: "An appointment booking interface where patients can find a doctor and choose a time slot.",
+        status: "In progress",
+        tags: ["Next.js", "TypeScript", "Supabase"],
+        demo: "",
+        github: "#",
+        image: "",
+      },
+      {
+        title: "Portfolio Website",
+        desc: "A personal developer portfolio showcasing skills, projects and contact information.",
+        status: "In progress",
+        tags: ["Next.js", "TypeScript", "Tailwind"],
+        demo: "",
+        github: "#",
+        image: "",
+      },
+    ],
+  },
+
+  services: {
+    label: "Services",
+    title: "How I can help",
+    subtitle: "Solutions shaped around your goals.",
+    items: [
+      {
+        icon: "code",
+        color: "#84cc16",
+        title: "Website development",
+        desc: "Modern, responsive websites for businesses, individuals and personal brands.",
+        points: ["Responsive design", "Modern UI", "Performance focused"],
+      },
+      {
+        icon: "window",
+        color: "#34d399",
+        title: "Web application",
+        desc: "Interactive, scalable web apps designed to solve real-world problems.",
+        points: ["Interactive interface", "Dynamic features", "Scalable structure"],
+      },
+      {
+        icon: "monitor",
+        color: "#2dd4bf",
+        title: "Landing page development",
+        desc: "Clean, focused pages that present your product or service clearly.",
+        points: ["Responsive layout", "Modern design", "Conversion focused"],
+      },
+      {
+        icon: "cart",
+        color: "#4ade80",
+        title: "E-commerce development",
+        desc: "Online stores with product management and smooth shopping experiences.",
+        points: ["Product management", "Cart and checkout", "Order handling"],
+      },
+      {
+        icon: "wrench",
+        color: "#bef264",
+        title: "Website maintenance",
+        desc: "Keeping existing websites updated, secure and running smoothly.",
+        points: ["Bug fixing", "Updates", "Improvements"],
+      },
+      {
+        icon: "database",
+        color: "#6ee7b7",
+        title: "API and backend development",
+        desc: "Backend systems and APIs that connect your app to reliable data.",
+        points: ["REST API", "Authentication", "Database design"],
+      },
+    ],
+  },
+
+  contact: {
+    label: "Start a project",
+    titleTop: "Let's work",
+    titleAccent: "Together",
+    text: "Have a modern website, web application or WordPress project in mind? Reach out directly using the form or the contact details below.",
+    items: [
+      { icon: "github", label: "GITHUB", value: "github.com/your-username", link: "#" },
+      { icon: "mail", label: "EMAIL", value: "your-email@example.com", link: "#" },
+      { icon: "linkedin", label: "LINKEDIN", value: "linkedin.com/in/your-username", link: "#" },
+      { icon: "whatsapp", label: "WHATSAPP & CALL", value: "+880 1XXX XXXXXX", link: "#" },
+      { icon: "pin", label: "LOCATION", value: "Dhaka, Bangladesh", link: "#" },
+    ],
+    networksLabel: "Professional networks",
+    formTitle: "Direct Inquiry Form",
+    formSubtitle: "Fill in the form and I'll get back to you.",
+    formBadge: "Available",
+    buttonText: "Send message",
+    note1: "Direct & Confidential",
+    note2: "Personal Reply",
+    categories: [
+      "Website Development",
+      "Web Application",
+      "Landing Page",
+      "E-commerce Development",
+      "WordPress Development",
+      "Other",
+    ],
+  },
+
+  footer: {
+    logo: "JT",
+    name: "Junayed Talha",
+    text: "Building modern, responsive and user-friendly web applications from Dhaka, Bangladesh.",
+    location: "Dhaka, Bangladesh",
+    reachTitle: "Direct Reach",
+    copyright: "© 2026 Junayed Talha. All rights reserved.",
+  },
+
+  socials: [
+    { icon: "github", link: "#" },
+    { icon: "linkedin", link: "#" },
+    { icon: "whatsapp", link: "#" },
+    { icon: "facebook", link: "#" },
+    { icon: "instagram", link: "#" },
+    { icon: "threads", link: "#" },
+  ],
+};
+
+export type Content = typeof defaultContent;
