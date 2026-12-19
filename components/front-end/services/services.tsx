@@ -1,7 +1,6 @@
 
 "use client";
 
-import { useSyncExternalStore } from "react";
 import { services as defaultServices } from "./service-data";
 
 import { CartIcon, WindowIcon } from "@/components/icon/icon";
@@ -35,16 +34,6 @@ type Service = {
   points: string[];
 };
 
-type ServicesData = {
-  sectionLabel: string;
-  heading: string;
-  description: string;
-  services: Service[];
-};
-
-const STORAGE_KEY = "portfolio-services";
-const CHANGE_EVENT = "portfolio-services-change";
-
 const ICON_KEYS: IconName[] = [
   "CodeIcon",
   "WindowIcon",
@@ -54,7 +43,6 @@ const ICON_KEYS: IconName[] = [
   "DatabaseIcon",
 ];
 
-// DEFAULT SERVICES
 const DEFAULT_SERVICES: Service[] = defaultServices.map(
   (service, index) => ({
     id: String(index + 1),
@@ -66,62 +54,7 @@ const DEFAULT_SERVICES: Service[] = defaultServices.map(
   })
 );
 
-const DEFAULT_DATA: ServicesData = {
-  sectionLabel: "Services",
-  heading: "How I can help",
-  description: "Solutions shaped around your goals.",
-  services: DEFAULT_SERVICES,
-};
-
-// LISTEN FOR CHANGES
-function subscribe(callback: () => void) {
-  window.addEventListener("storage", callback);
-  window.addEventListener(CHANGE_EVENT, callback);
-
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener(CHANGE_EVENT, callback);
-  };
-}
-
-function getSnapshot() {
-  return localStorage.getItem(STORAGE_KEY);
-}
-
-function getServerSnapshot() {
-  return null;
-}
-
-// GET SERVICES DATA
-function getData(savedData: string | null): ServicesData {
-  if (!savedData) return DEFAULT_DATA;
-
-  try {
-    const parsed = JSON.parse(savedData);
-
-    return {
-      ...DEFAULT_DATA,
-      ...parsed,
-      services: Array.isArray(parsed.services)
-        ? parsed.services.map(
-            (service: Partial<Service>, index: number) => ({
-              ...DEFAULT_SERVICES[index % DEFAULT_SERVICES.length],
-              ...service,
-              id: String(service.id ?? index + 1),
-              points: Array.isArray(service.points)
-                ? service.points
-                : [],
-            })
-          )
-        : DEFAULT_SERVICES,
-    };
-  } catch {
-    return DEFAULT_DATA;
-  }
-}
-
-// ICON MAPPING
-function getServiceIcon(icon: IconName) {
+const getServiceIcon = (icon: IconName) => {
   const icons = {
     CodeIcon: <CodeIcon />,
     WindowIcon: <WindowIcon />,
@@ -132,17 +65,9 @@ function getServiceIcon(icon: IconName) {
   };
 
   return icons[icon] ?? <CodeIcon />;
-}
+};
 
 const Services = () => {
-  const savedData = useSyncExternalStore(
-    subscribe,
-    getSnapshot,
-    getServerSnapshot
-  );
-
-  const data = getData(savedData);
-
   return (
     <section
       id="services"
@@ -175,22 +100,22 @@ const Services = () => {
           <span className="h-px w-10 bg-[var(--accent)]" />
 
           <p className={`${mono} text-xs font-bold uppercase tracking-[0.25em] text-[var(--accent)]`}>
-            {data.sectionLabel}
+            Services
           </p>
         </div>
 
         <h2 className={`${anton} mt-3 text-5xl leading-none text-emerald-50 sm:text-6xl`}>
-          {data.heading}
+          How I can help
         </h2>
 
         <p className="mt-4 font-['Inter'] text-lg text-[var(--soft)]/80">
-          {data.description}
+          Solutions shaped around your goals.
         </p>
 
         {/* SERVICE CARDS */}
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
 
-          {data.services.map((service) => (
+          {DEFAULT_SERVICES.map((service) => (
             <div
               key={service.id}
               className="group rounded-3xl border border-white/10 bg-[#0d1714] p-8 transition hover:-translate-y-1 hover:border-[var(--c)]/60"

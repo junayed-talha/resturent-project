@@ -1,7 +1,6 @@
 
 "use client";
 
-import { useSyncExternalStore } from "react";
 import type { CSSProperties } from "react";
 
 import { ExternalIcon, GithubIcon } from "@/components/icon/icon";
@@ -17,19 +16,7 @@ type Project = {
   github: string;
 };
 
-type ProjectsData = {
-  accent: string;
-  soft: string;
-  sectionLabel: string;
-  heading: string;
-  description: string;
-  projects: Project[];
-};
-
-const STORAGE_KEY = "portfolio-projects";
-const CHANGE_EVENT = "portfolio-projects-change";
-
-const DEFAULT_DATA: ProjectsData = {
+const DEFAULT_DATA = {
   accent: "#84cc16",
   soft: "#86efac",
   sectionLabel: "Projects",
@@ -42,7 +29,7 @@ const DEFAULT_DATA: ProjectsData = {
       desc: "A modern online shopping website.",
       image: "",
       tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-      status: "Completed",
+      status: "Completed" as const,
       demo: "",
       github: "",
     },
@@ -52,61 +39,12 @@ const DEFAULT_DATA: ProjectsData = {
       desc: "A simple task management application.",
       image: "",
       tags: ["React", "TypeScript", "Tailwind CSS"],
-      status: "In Progress",
+      status: "In Progress" as const,
       demo: "",
       github: "",
     },
   ],
 };
-
-// Local Storage subscription
-function subscribe(callback: () => void) {
-  window.addEventListener("storage", callback);
-  window.addEventListener(CHANGE_EVENT, callback);
-
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener(CHANGE_EVENT, callback);
-  };
-}
-
-function getSnapshot() {
-  return localStorage.getItem(STORAGE_KEY);
-}
-
-function getServerSnapshot() {
-  return null;
-}
-
-// Saved data read
-function getProjectsData(savedData: string | null): ProjectsData {
-  if (!savedData) return DEFAULT_DATA;
-
-  try {
-    const parsed = JSON.parse(savedData);
-
-    return {
-      ...DEFAULT_DATA,
-      ...parsed,
-      projects: Array.isArray(parsed.projects)
-        ? parsed.projects.map(
-            (project: Partial<Project>, index: number) => ({
-              ...DEFAULT_DATA.projects[0],
-              ...project,
-              id: String(project.id ?? index + 1),
-              tags: Array.isArray(project.tags) ? project.tags : [],
-              status:
-                project.status === "Completed"
-                  ? "Completed"
-                  : "In Progress",
-            })
-          )
-        : DEFAULT_DATA.projects,
-    };
-  } catch {
-    return DEFAULT_DATA;
-  }
-}
 
 const anton = "font-['Anton']";
 const mono = "font-['JetBrains_Mono']";
@@ -118,13 +56,7 @@ const tagStyles = [
 ];
 
 const Projects = () => {
-  const savedData = useSyncExternalStore(
-    subscribe,
-    getSnapshot,
-    getServerSnapshot
-  );
-
-  const data = getProjectsData(savedData);
+  const data = DEFAULT_DATA;
 
   const sectionStyle = {
     "--accent": data.accent,
@@ -181,7 +113,7 @@ const Projects = () => {
         {/* PROJECT GRID */}
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
 
-          {data.projects.map((p, i) => (
+          {data.projects.map((p) => (
             <article
               key={p.id}
               className="group flex flex-col overflow-hidden rounded-3xl border border-[var(--accent)]/20 bg-[#0d1714] transition hover:border-[var(--accent)]/60"
